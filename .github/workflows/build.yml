@@ -16,11 +16,11 @@ jobs:
         with:
           name: wake-buddy-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-      - name: Publish v1.0 release with APK
+      - name: Publish v1.1 release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0
-          name: Wake Buddy Alarm v1.0
+          tag_name: v1.1
+          name: Wake Buddy Alarm v1.1
           body: |
             Android alarm that SMS-alerts your friend if you don't snooze or switch it off.
             Install app-debug.apk, grant SMS + Notifications + Alarms permissions, enter friend number in app.

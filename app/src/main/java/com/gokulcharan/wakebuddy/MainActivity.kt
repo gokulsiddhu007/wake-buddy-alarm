@@ -6,11 +6,11 @@ import android.os.Build
 import android.os.Bundle
 import android.view.Gravity
 import android.widget.*
-import androidx.appcompat.app.AppCompatActivity
+import android.app.Activity
 import androidx.core.app.ActivityCompat
 import java.text.SimpleDateFormat
 import java.util.*
-class MainActivity:AppCompatActivity(){
+class MainActivity:Activity(){
     override fun onCreate(b:Bundle?){
         super.onCreate(b)
         val perms=mutableListOf(Manifest.permission.SEND_SMS)
